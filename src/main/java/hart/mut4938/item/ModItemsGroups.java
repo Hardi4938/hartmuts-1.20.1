@@ -1,6 +1,7 @@
 package hart.mut4938.item;
 
 import hart.mut4938.Hartmuts;
+import hart.mut4938.block.ModBlocks;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -22,6 +23,7 @@ public class ModItemsGroups {
                         entries.add(ModItems.LEON_THOMA);
                         entries.add(ModItems.NICO_SCHUTT);
                         entries.add(Items.DIAMOND_BLOCK);
+                        entries.add(ModBlocks.LEON_BLOCK);
                     })
                     .build()
     );
