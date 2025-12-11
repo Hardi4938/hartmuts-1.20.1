@@ -1,5 +1,6 @@
 package hart.mut4938;
 
+import hart.mut4938.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -15,5 +16,7 @@ public class Hartmuts implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-	}
+        ModItems.registerModItems();
+
+    }
 }
