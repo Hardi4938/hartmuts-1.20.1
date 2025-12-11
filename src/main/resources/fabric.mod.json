@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "hartmuts",
+	"version": "${version}",
+	"name": "Hartmuts",
+	"description": "Hartmuts Erste mod",
+	"authors": [
+		"Hartmut"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/hartmuts/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"hart.mut4938.Hartmuts"
+		],
+		"client": [
+			"hart.mut4938.HartmutsClient"
+		]
+	},
+	"mixins": [
+		"hartmuts.mixins.json",
+		{
+			"config": "hartmuts.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
